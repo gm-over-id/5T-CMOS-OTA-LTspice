@@ -249,7 +249,7 @@ $$
 
 ### 5.12 Settling Time
 
-For a first-order response, the time required to enter a %2%% error band is:
+For a first-order response, the time required to enter a T_{s,2\%} error band is:
 
 $$
 T_{s,2\%} \approx -\tau \ln(0.02) \approx 3.912\tau, \qquad \tau = R_{out} C_L

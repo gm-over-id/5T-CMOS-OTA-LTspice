@@ -357,8 +357,7 @@ Using the M1 drain current and calculated overdrive voltage:
 g_{m1} = \frac{2 I_{D1}}{V_{OV1}} = \frac{2(5.02479\ \mu\text{A})}{0.147843\text{ V}} \implies \boxed{g_{m1} \approx 67.96\ \mu\text{S}}
 ```
 
-For M2 and M4 (first-order approximation $r_o \approx 1/(\lambda I_D)$):
-
+For M2 and M4 (first-order approximation $`r_o \approx 1/(\lambda I_D)`$):
 ```math
 r_{o2} \approx \frac{1}{0.05(5.02479\ \mu\text{A})} \approx 3.980\text{ M}\Omega, \qquad r_{o4} \approx 3.980\text{ M}\Omega
 ```
@@ -373,7 +372,7 @@ Using the simplified small-signal model:
 A_v \approx g_{m1} R_{out} \approx 67.96\ \mu\text{S} \times 1.990\text{ M}\Omega \implies \boxed{A_v \approx 135.2\text{ V/V}}
 ```
 
-*(Including the $(1 + \lambda V_{DS})$ factor refines $R_{out} \approx 2.065\text{ M}\Omega$ and $A_v \approx 140.34\text{ V/V}$, closely matching LTspice.)*
+> **Note:** Including the $`(1 + \lambda V_{DS})`$ factor refines $`R_{out} \approx 2.065\text{ M}\Omega`$ and $`A_v \approx 140.34\text{ V/V}`$, closely matching LTspice.
 
 ---
 

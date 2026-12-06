@@ -305,8 +305,8 @@ P_{DC} = V_{DD} \times I_{DD} = 1.8\text{ V} \times 10.0496\ \mu\text{A} \implie
 
 ### 🖼️ DC Operating-Point Screenshots
 
-| DC Operating Point Setup | DC OP Schematic |
-| :---: | :---: |
+| DC Operating Point Setup |
+| :---: |
 | ![DC OP Setup](Screenshots/03_DC_Operating_Point_Setup.png) |
 
 ---

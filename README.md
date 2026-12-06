@@ -307,7 +307,7 @@ P_{DC} = V_{DD} \times I_{DD} = 1.8\text{ V} \times 10.0496\ \mu\text{A} \implie
 
 | DC Operating Point Setup | DC OP Schematic |
 | :---: | :---: |
-| ![DC OP Setup](Screenshots/03_DC_Operating_Point_Setup.png) | ![DC OP Schematic](Screenshots/16_DC_OP_Schematic.png) |
+| ![DC OP Setup](Screenshots/03_DC_Operating_Point_Setup.png) |
 
 ---
 
@@ -443,7 +443,7 @@ f_p \approx \frac{1}{2\pi(2.061 \times 10^6)(1 \times 10^{-12})} \implies \boxed
 | :---: | :---: |
 | ![AC Analysis Setup](Screenshots/04_AC_Analysis_Setup.png) | ![AC Open Loop Bode Plot](Screenshots/05_AC_Open_Loop_Gain_Bode_Plot.png) |
 
-| Low-Frequency Gain (1 Hz) | Near-$-3\text{ dB}$ Bandwidth | Unity-Gain Frequency (UGF) |
+| Low-Frequency Gain (1 Hz) | Near -3 dB Bandwidth | Unity-Gain Frequency (UGF) |
 | :---: | :---: | :---: |
 | ![AC Low Frequency Gain](Screenshots/06_AC_Low_Frequency_Gain.png) | ![AC 3dB Bandwidth](Screenshots/07_AC_3dB_Bandwidth.png) | ![AC UGF Cursor](Screenshots/08_AC_UGF_Cursor.png) |
 

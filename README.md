@@ -407,7 +407,7 @@ Target magnitude: $A_{3\text{dB}} = 42.927693 - 3 = 39.927693\text{ dB}$.
 | Phase | $-45.019722^\circ$ |
 | Group Delay | $1.0334061\ \mu\text{s}$ |
 
-*(The measured cursor is approximately $0.013551\text{ dB}$ below the calculated $-3\text{ dB}$ target.)*
+*(The measured cursor is approximately 0.013551 dB below the calculated -3 dB target.)*
 
 ### 9.4 Unity-Gain Frequency
 

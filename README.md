@@ -29,7 +29,8 @@
 16. [Consolidated Performance Summary](#16-consolidated-performance-summary)
 17. [Repository Contents](#17-repository-contents)
 18. [Limitations and Future Scope](#18-limitations-and-future-scope)
-19. [Conclusion](#19-conclusion)
+19. [Project Documentation & Downloads](#19-project-documentation--downloads)
+20. [Conclusion](#20-conclusion)
 
 ---
 
@@ -694,7 +695,16 @@ The present work is a simulation-based study using simplified Level-1 MOSFET mod
 
 ---
 
-## 19. Conclusion
+## 19. Project Documentation & Downloads
+
+| Document | Format | Link |
+| :--- | :---: | :--- |
+| **IEEE-Style Technical Paper** | PDF | [View / Download Paper](Documentation/5T_CMOS_OTA_IEEE_Paper_Final_Refined.pdf) |
+| **Project Presentation Slides** | PPTX | [Download Presentation](Documentation/5T_CMOS_OTA_Presentation.pptx) |
+
+---
+
+## 20. Conclusion
 
 This project demonstrates the transistor-level design and simulation-based characterization of a five-transistor CMOS operational transconductance amplifier. The simulated circuit exhibits approximately $42.93\text{ dB}$ low-frequency differential gain, a unity-gain frequency near $10.78\text{ MHz}$, and a common-mode rejection ratio of approximately $91.73\text{ dB}$. The transient study yields rising and falling slew-rate magnitudes of approximately $9.95\text{ V/}\mu\text{s}$ and $10.12\text{ V/}\mu\text{s}$, respectively, and a measured 2% settling interval of approximately $8.16\ \mu\text{s}$.
 

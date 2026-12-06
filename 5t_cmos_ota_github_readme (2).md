@@ -640,7 +640,7 @@ T_{s,2\%} \approx 3.912\tau
 | Gain-referenced $\text{PSRR}^-$ / lower-return rejection | $91.703234\text{ dB}$ |
 | Rising slew rate | $9.94967\text{ V/}\mu\text{s}$ |
 | Falling slew-rate magnitude | $10.1169\text{ V/}\mu\text{s}$ |
-| 2% settling time ($T_{s,2\%}$) | $8.1618497\ \mu\text{s}$ |
+| 2% settling time ($T_s$) | $8.1618497\ \mu\text{s}$ |
 
 ---
 

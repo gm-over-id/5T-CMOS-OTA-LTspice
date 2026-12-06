@@ -74,7 +74,7 @@ The differential input stage converts an input voltage difference into a differe
 
 ### 🖼️ Circuit Schematic
 
-![Main 5T OTA Schematic](Screenshots/01_Main_5T_OTA_Schematic.webp)
+![Main 5T OTA Schematic](Screenshots/01_Main_5T_OTA_Schematic.png)
 
 ---
 

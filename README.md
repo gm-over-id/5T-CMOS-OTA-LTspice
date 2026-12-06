@@ -671,10 +671,8 @@ Suggested repository organization:
 │   ├── ...
 │   └── 44_PSRR_Plus_Low_Frequency_Cursor.png
 │
-├── Calculations/
-│   └── Design_Calculations.pdf
-│
 └── Documentation/
+    ├── 5T CMOS OTA Design Calculations.pdf
     ├── 5T_CMOS_OTA_IEEE_Paper_Final_Refined.pdf
     ├── 5T_CMOS_OTA_Presentation.pptx
     └── README.md
@@ -705,7 +703,7 @@ The present work is a simulation-based study using simplified Level-1 MOSFET mod
 | :--- | :---: | :--- |
 | **IEEE-Style Technical Paper** | PDF | [View / Download Paper](Documentation/5T_CMOS_OTA_IEEE_Paper_Final_Refined.pdf) |
 | **Project Presentation Slides** | PPTX | [Download Presentation](Documentation/5T_CMOS_OTA_Presentation.pptx) |
-| **Hand Design Calculations** | PDF | [View / Download Calculations](Calculations/Design_Calculations.pdf) |
+| **Hand Design Calculations** | PDF | [View / Download Calculations](Documentation/5T%20CMOS%20OTA%20Design%20Calculations.pdf) |
 
 ---
 

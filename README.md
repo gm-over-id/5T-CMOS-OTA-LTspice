@@ -9,7 +9,7 @@
 
 ---
 
-## 📌 Table of Contents
+## 📌 Table of Contents 
 
 1. [Project Overview](#1-project-overview)
 2. [Circuit Architecture](#2-circuit-architecture)
